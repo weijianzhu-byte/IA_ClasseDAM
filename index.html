@@ -105,6 +105,39 @@
 
             </table>
         </section>
+        <section>
+            <h2>Deixa la teva valoració</h2>
+            <form action="submit" method="Post">
+                <label for="nom">Nom:</label>
+                <input type="text" name="nom" placeholder="Escriu el teu nom">
+                <br><br>
+                <label for="Correu">Correu electrònic:</label>
+                <input type="email" name="correu" placeholder="exemple@gmail.com">
+                <br><br>
+                <label for ="valoracio">Quina IA vols valorar?</label>
+                <select name="valoracio">
+                    <option value="claude">Claude</option>
+                    <option value="chatgpt">ChatGPT</option>
+                    <option value="gemini">Gemini</option>
+                </select>
+                <br><br>
+                <label for="valoracio">Com valores aquesta IA?</label>
+                <br><br>
+                <input type="radio" name="valoracio" value="excel·lent">Excel·lent
+                <input type="radio" name="valoracio" value="bona">Bona
+                <input type="radio" name="valoracio" value="millorable">Millorable
+                <br><br>
+                <label for="comentari">Comentari:</label>
+                <br>
+                <textarea id="comentari" name="comentari" rows="4" cols="50" placeholder="Escriu aquí els teus comentaris..."></textarea>
+                <br><br>
+                <input type="checkbox" name="checkbox">
+                <label for="checkbox">Vull revre novetats sobre IA</label>
+                <br><br>
+                <input type="submit" value="Enviar">
+            </form>
+            
+        </section>
         <aside>
             <p>Ranquing eines d'IA preferides</p>
             <ol>
